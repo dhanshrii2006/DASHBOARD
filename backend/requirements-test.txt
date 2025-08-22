@@ -1,0 +1,9 @@
+# Python testing requirements
+pytest==7.4.0
+pytest-cov==4.1.0
+pytest-mock==3.11.1
+requests-mock==1.11.0
+httpx==0.24.1
+freezegun==1.2.2  # For time-based testing with frozen clock
+python-dateutil==2.8.2
+coverage==7.3.2

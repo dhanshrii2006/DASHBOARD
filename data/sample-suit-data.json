@@ -1,0 +1,352 @@
+[
+  {
+    "timestamp": "2025-08-22T10:00:00+05:30",
+    "imageUrl": "/suit-data/2025-08-22-1000.png",
+    "metadata": {
+      "wavelength": "171 Å",
+      "resolution": "4096x4096",
+      "exposureTime": "2.0s",
+      "instrument": "SUIT",
+      "quality": 0.95
+    },
+    "regions": [
+      {
+        "id": "AR13256",
+        "type": "activeRegion",
+        "coordinates": {
+          "x": 450,
+          "y": 850
+        },
+        "area": 125,
+        "fluxIntensity": 3.4,
+        "classification": "beta-gamma"
+      },
+      {
+        "id": "CH270",
+        "type": "coronalHole",
+        "coordinates": {
+          "x": 1200,
+          "y": 2100
+        },
+        "area": 650,
+        "polarityDominance": "negative"
+      },
+      {
+        "id": "FL25082210",
+        "type": "flare",
+        "coordinates": {
+          "x": 455,
+          "y": 848
+        },
+        "peakTime": "2025-08-22T09:55:00+05:30",
+        "class": "C2.5",
+        "duration": 15
+      }
+    ],
+    "brightness": 72.5,
+    "contrast": 1.2,
+    "features": {
+      "prominences": 3,
+      "filaments": 5,
+      "sigmoidStructures": 1
+    }
+  },
+  {
+    "timestamp": "2025-08-22T09:00:00+05:30",
+    "imageUrl": "/suit-data/2025-08-22-0900.png",
+    "metadata": {
+      "wavelength": "171 Å",
+      "resolution": "4096x4096",
+      "exposureTime": "2.0s",
+      "instrument": "SUIT",
+      "quality": 0.94
+    },
+    "regions": [
+      {
+        "id": "AR13256",
+        "type": "activeRegion",
+        "coordinates": {
+          "x": 448,
+          "y": 850
+        },
+        "area": 125,
+        "fluxIntensity": 3.3,
+        "classification": "beta-gamma"
+      },
+      {
+        "id": "CH270",
+        "type": "coronalHole",
+        "coordinates": {
+          "x": 1195,
+          "y": 2100
+        },
+        "area": 645,
+        "polarityDominance": "negative"
+      }
+    ],
+    "brightness": 72.0,
+    "contrast": 1.2,
+    "features": {
+      "prominences": 3,
+      "filaments": 5,
+      "sigmoidStructures": 1
+    }
+  },
+  {
+    "timestamp": "2025-08-22T08:00:00+05:30",
+    "imageUrl": "/suit-data/2025-08-22-0800.png",
+    "metadata": {
+      "wavelength": "171 Å",
+      "resolution": "4096x4096",
+      "exposureTime": "2.0s",
+      "instrument": "SUIT",
+      "quality": 0.93
+    },
+    "regions": [
+      {
+        "id": "AR13256",
+        "type": "activeRegion",
+        "coordinates": {
+          "x": 446,
+          "y": 850
+        },
+        "area": 124,
+        "fluxIntensity": 3.3,
+        "classification": "beta-gamma"
+      },
+      {
+        "id": "CH270",
+        "type": "coronalHole",
+        "coordinates": {
+          "x": 1190,
+          "y": 2098
+        },
+        "area": 640,
+        "polarityDominance": "negative"
+      }
+    ],
+    "brightness": 71.8,
+    "contrast": 1.2,
+    "features": {
+      "prominences": 3,
+      "filaments": 5,
+      "sigmoidStructures": 1
+    }
+  },
+  {
+    "timestamp": "2025-08-22T07:00:00+05:30",
+    "imageUrl": "/suit-data/2025-08-22-0700.png",
+    "metadata": {
+      "wavelength": "171 Å",
+      "resolution": "4096x4096",
+      "exposureTime": "2.0s",
+      "instrument": "SUIT",
+      "quality": 0.92
+    },
+    "regions": [
+      {
+        "id": "AR13256",
+        "type": "activeRegion",
+        "coordinates": {
+          "x": 444,
+          "y": 849
+        },
+        "area": 124,
+        "fluxIntensity": 3.2,
+        "classification": "beta-gamma"
+      },
+      {
+        "id": "CH270",
+        "type": "coronalHole",
+        "coordinates": {
+          "x": 1185,
+          "y": 2095
+        },
+        "area": 635,
+        "polarityDominance": "negative"
+      }
+    ],
+    "brightness": 71.5,
+    "contrast": 1.19,
+    "features": {
+      "prominences": 3,
+      "filaments": 5,
+      "sigmoidStructures": 1
+    }
+  },
+  {
+    "timestamp": "2025-08-21T20:00:00+05:30",
+    "imageUrl": "/suit-data/2025-08-21-2000.png",
+    "metadata": {
+      "wavelength": "171 Å",
+      "resolution": "4096x4096",
+      "exposureTime": "2.0s",
+      "instrument": "SUIT",
+      "quality": 0.91
+    },
+    "regions": [
+      {
+        "id": "AR13256",
+        "type": "activeRegion",
+        "coordinates": {
+          "x": 420,
+          "y": 845
+        },
+        "area": 120,
+        "fluxIntensity": 3.0,
+        "classification": "beta-gamma"
+      },
+      {
+        "id": "CH270",
+        "type": "coronalHole",
+        "coordinates": {
+          "x": 1150,
+          "y": 2080
+        },
+        "area": 620,
+        "polarityDominance": "negative"
+      }
+    ],
+    "brightness": 71.0,
+    "contrast": 1.18,
+    "features": {
+      "prominences": 3,
+      "filaments": 4,
+      "sigmoidStructures": 1
+    }
+  },
+  {
+    "timestamp": "2025-08-21T19:00:00+05:30",
+    "imageUrl": "/suit-data/2025-08-21-1900.png",
+    "metadata": {
+      "wavelength": "171 Å",
+      "resolution": "4096x4096",
+      "exposureTime": "2.0s",
+      "instrument": "SUIT",
+      "quality": 0.92
+    },
+    "regions": [
+      {
+        "id": "AR13256",
+        "type": "activeRegion",
+        "coordinates": {
+          "x": 418,
+          "y": 844
+        },
+        "area": 120,
+        "fluxIntensity": 3.0,
+        "classification": "beta-gamma"
+      },
+      {
+        "id": "CH270",
+        "type": "coronalHole",
+        "coordinates": {
+          "x": 1145,
+          "y": 2078
+        },
+        "area": 615,
+        "polarityDominance": "negative"
+      }
+    ],
+    "brightness": 70.8,
+    "contrast": 1.18,
+    "features": {
+      "prominences": 2,
+      "filaments": 4,
+      "sigmoidStructures": 1
+    }
+  },
+  {
+    "timestamp": "2025-08-21T18:00:00+05:30",
+    "imageUrl": "/suit-data/2025-08-21-1800.png",
+    "metadata": {
+      "wavelength": "171 Å",
+      "resolution": "4096x4096",
+      "exposureTime": "2.0s",
+      "instrument": "SUIT",
+      "quality": 0.93
+    },
+    "regions": [
+      {
+        "id": "AR13256",
+        "type": "activeRegion",
+        "coordinates": {
+          "x": 416,
+          "y": 843
+        },
+        "area": 118,
+        "fluxIntensity": 2.9,
+        "classification": "beta-gamma"
+      },
+      {
+        "id": "CH270",
+        "type": "coronalHole",
+        "coordinates": {
+          "x": 1140,
+          "y": 2075
+        },
+        "area": 610,
+        "polarityDominance": "negative"
+      }
+    ],
+    "brightness": 70.5,
+    "contrast": 1.17,
+    "features": {
+      "prominences": 2,
+      "filaments": 4,
+      "sigmoidStructures": 1
+    }
+  },
+  {
+    "timestamp": "2025-08-21T16:00:00+05:30",
+    "imageUrl": "/suit-data/2025-08-21-1600.png",
+    "metadata": {
+      "wavelength": "171 Å",
+      "resolution": "4096x4096",
+      "exposureTime": "2.0s",
+      "instrument": "SUIT",
+      "quality": 0.95
+    },
+    "regions": [
+      {
+        "id": "AR13254",
+        "type": "activeRegion",
+        "coordinates": {
+          "x": 1850,
+          "y": 1420
+        },
+        "area": 95,
+        "fluxIntensity": 2.1,
+        "classification": "beta"
+      },
+      {
+        "id": "AR13256",
+        "type": "activeRegion",
+        "coordinates": {
+          "x": 412,
+          "y": 842
+        },
+        "area": 118,
+        "fluxIntensity": 2.8,
+        "classification": "beta-gamma"
+      },
+      {
+        "id": "CH270",
+        "type": "coronalHole",
+        "coordinates": {
+          "x": 1135,
+          "y": 2070
+        },
+        "area": 605,
+        "polarityDominance": "negative"
+      }
+    ],
+    "brightness": 70.2,
+    "contrast": 1.17,
+    "features": {
+      "prominences": 2,
+      "filaments": 3,
+      "sigmoidStructures": 0
+    }
+  }
+]

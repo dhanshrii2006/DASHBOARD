@@ -1,0 +1,152 @@
+[
+  {
+    "timestamp": "2025-08-22T10:00:00+05:30",
+    "speed": 450,
+    "density": 5.2,
+    "temperature": 120000,
+    "magneticField": {
+      "strength": 5.5,
+      "direction": { "x": 0.8, "y": 0.1, "z": 0.1 }
+    },
+    "flux": {
+      "protons": [12, 18, 22, 25, 24, 21, 19, 15, 12, 10, 8, 7],
+      "electrons": [55, 62, 68, 72, 75, 72, 68, 63, 58, 52, 48, 45],
+      "alphaParticles": [3, 4, 5, 6, 7, 6, 5, 4, 3, 2, 2, 1]
+    }
+  },
+  {
+    "timestamp": "2025-08-22T09:00:00+05:30",
+    "speed": 430,
+    "density": 4.8,
+    "temperature": 115000,
+    "magneticField": {
+      "strength": 5.2,
+      "direction": { "x": 0.75, "y": 0.15, "z": 0.1 }
+    },
+    "flux": {
+      "protons": [10, 15, 19, 22, 21, 18, 16, 12, 10, 8, 6, 5],
+      "electrons": [50, 58, 64, 68, 70, 67, 63, 58, 53, 48, 44, 40],
+      "alphaParticles": [2, 3, 4, 5, 6, 5, 4, 3, 2, 1, 1, 1]
+    }
+  },
+  {
+    "timestamp": "2025-08-22T08:00:00+05:30",
+    "speed": 425,
+    "density": 4.5,
+    "temperature": 110000,
+    "magneticField": {
+      "strength": 5.0,
+      "direction": { "x": 0.7, "y": 0.2, "z": 0.1 }
+    },
+    "flux": {
+      "protons": [9, 14, 18, 20, 19, 17, 15, 11, 9, 7, 5, 4],
+      "electrons": [48, 55, 60, 64, 67, 64, 60, 55, 50, 45, 42, 38],
+      "alphaParticles": [2, 3, 4, 4, 5, 4, 3, 3, 2, 1, 1, 1]
+    }
+  },
+  {
+    "timestamp": "2025-08-22T07:00:00+05:30",
+    "speed": 420,
+    "density": 4.3,
+    "temperature": 105000,
+    "magneticField": {
+      "strength": 4.8,
+      "direction": { "x": 0.65, "y": 0.25, "z": 0.1 }
+    },
+    "flux": {
+      "protons": [8, 12, 16, 18, 17, 15, 13, 10, 8, 6, 4, 3],
+      "electrons": [45, 52, 58, 62, 64, 61, 57, 52, 47, 42, 39, 35],
+      "alphaParticles": [1, 2, 3, 4, 4, 3, 3, 2, 1, 1, 1, 0]
+    }
+  },
+  {
+    "timestamp": "2025-08-22T06:00:00+05:30",
+    "speed": 415,
+    "density": 4.0,
+    "temperature": 100000,
+    "magneticField": {
+      "strength": 4.5,
+      "direction": { "x": 0.6, "y": 0.3, "z": 0.1 }
+    },
+    "flux": {
+      "protons": [7, 11, 15, 17, 16, 14, 12, 9, 7, 5, 4, 3],
+      "electrons": [42, 49, 55, 59, 61, 58, 54, 49, 44, 39, 36, 32],
+      "alphaParticles": [1, 2, 3, 3, 4, 3, 2, 2, 1, 1, 0, 0]
+    }
+  },
+  {
+    "timestamp": "2025-08-22T05:00:00+05:30",
+    "speed": 410,
+    "density": 3.8,
+    "temperature": 95000,
+    "magneticField": {
+      "strength": 4.2,
+      "direction": { "x": 0.55, "y": 0.35, "z": 0.1 }
+    },
+    "flux": {
+      "protons": [6, 10, 14, 16, 15, 13, 11, 8, 6, 4, 3, 2],
+      "electrons": [40, 46, 52, 56, 58, 55, 51, 46, 41, 36, 33, 30],
+      "alphaParticles": [1, 2, 2, 3, 3, 2, 2, 1, 1, 0, 0, 0]
+    }
+  },
+  {
+    "timestamp": "2025-08-21T21:00:00+05:30",
+    "speed": 650,
+    "density": 8.5,
+    "temperature": 180000,
+    "magneticField": {
+      "strength": 12.0,
+      "direction": { "x": 0.9, "y": 0.05, "z": 0.05 }
+    },
+    "flux": {
+      "protons": [30, 42, 55, 63, 60, 52, 43, 35, 28, 22, 18, 15],
+      "electrons": [110, 130, 150, 165, 160, 145, 130, 115, 100, 90, 80, 70],
+      "alphaParticles": [8, 12, 16, 18, 17, 15, 12, 10, 8, 6, 5, 4]
+    }
+  },
+  {
+    "timestamp": "2025-08-21T20:00:00+05:30",
+    "speed": 600,
+    "density": 7.8,
+    "temperature": 170000,
+    "magneticField": {
+      "strength": 10.5,
+      "direction": { "x": 0.85, "y": 0.1, "z": 0.05 }
+    },
+    "flux": {
+      "protons": [25, 38, 50, 58, 55, 48, 40, 32, 26, 20, 16, 13],
+      "electrons": [100, 120, 140, 155, 150, 135, 120, 105, 90, 80, 70, 60],
+      "alphaParticles": [7, 10, 14, 16, 15, 13, 10, 8, 6, 5, 4, 3]
+    }
+  },
+  {
+    "timestamp": "2025-08-21T19:00:00+05:30",
+    "speed": 550,
+    "density": 7.0,
+    "temperature": 160000,
+    "magneticField": {
+      "strength": 9.0,
+      "direction": { "x": 0.8, "y": 0.15, "z": 0.05 }
+    },
+    "flux": {
+      "protons": [20, 32, 45, 52, 50, 43, 36, 28, 22, 17, 14, 11],
+      "electrons": [90, 110, 130, 145, 140, 125, 110, 95, 80, 70, 60, 50],
+      "alphaParticles": [6, 9, 12, 14, 13, 11, 9, 7, 5, 4, 3, 2]
+    }
+  },
+  {
+    "timestamp": "2025-08-21T18:00:00+05:30",
+    "speed": 500,
+    "density": 6.5,
+    "temperature": 150000,
+    "magneticField": {
+      "strength": 8.0,
+      "direction": { "x": 0.75, "y": 0.2, "z": 0.05 }
+    },
+    "flux": {
+      "protons": [18, 28, 40, 47, 45, 39, 32, 25, 20, 15, 12, 10],
+      "electrons": [80, 100, 120, 135, 130, 115, 100, 85, 70, 60, 50, 45],
+      "alphaParticles": [5, 8, 11, 13, 12, 10, 8, 6, 4, 3, 2, 2]
+    }
+  }
+]

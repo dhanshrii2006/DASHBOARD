@@ -1,0 +1,359 @@
+[
+  {
+    "id": "CME20250822-001",
+    "timestamp": "2025-08-22T09:52:00+05:30",
+    "detectionMethod": "SUIT-automated",
+    "associatedEvents": {
+      "flare": {
+        "id": "FL25082210",
+        "class": "C2.5",
+        "location": "N12E15",
+        "activeRegion": "AR13256"
+      },
+      "filamentEruption": null,
+      "otherEvent": null
+    },
+    "kinematicsInitial": {
+      "speed": 620,
+      "acceleration": 38,
+      "direction": {
+        "longitude": 15,
+        "latitude": 12
+      },
+      "width": 45
+    },
+    "kinematicsRevised": {
+      "speed": 650,
+      "acceleration": 42,
+      "direction": {
+        "longitude": 17,
+        "latitude": 13
+      },
+      "width": 48
+    },
+    "morphology": {
+      "type": "partial-halo",
+      "brightness": "average",
+      "structure": "three-part"
+    },
+    "alert": {
+      "level": "moderate",
+      "timeIssued": "2025-08-22T10:02:00+05:30",
+      "estimatedArrival": "2025-08-24T06:15:00+05:30",
+      "probability": 0.75,
+      "impactType": "glancing-blow",
+      "geoeffectiveness": "moderate"
+    },
+    "forecastHistory": [
+      {
+        "timestamp": "2025-08-22T10:02:00+05:30",
+        "arrivalTime": "2025-08-24T08:30:00+05:30",
+        "probability": 0.65,
+        "geoeffectiveness": "low-to-moderate"
+      },
+      {
+        "timestamp": "2025-08-22T12:00:00+05:30",
+        "arrivalTime": "2025-08-24T07:15:00+05:30",
+        "probability": 0.72,
+        "geoeffectiveness": "moderate"
+      },
+      {
+        "timestamp": "2025-08-22T18:00:00+05:30",
+        "arrivalTime": "2025-08-24T06:15:00+05:30",
+        "probability": 0.75,
+        "geoeffectiveness": "moderate"
+      }
+    ],
+    "images": {
+      "detectionImage": "/cme-data/cme20250822-001-detection.png",
+      "differenceImage": "/cme-data/cme20250822-001-diff.png",
+      "j-map": "/cme-data/cme20250822-001-jmap.png"
+    }
+  },
+  {
+    "id": "CME20250821-005",
+    "timestamp": "2025-08-21T19:15:00+05:30",
+    "detectionMethod": "SUIT-manual",
+    "associatedEvents": {
+      "flare": {
+        "id": "FL25082117",
+        "class": "M1.2",
+        "location": "S05W42",
+        "activeRegion": "AR13250"
+      },
+      "filamentEruption": {
+        "id": "FE25082101",
+        "location": "S04W40"
+      },
+      "otherEvent": null
+    },
+    "kinematicsInitial": {
+      "speed": 1250,
+      "acceleration": -12,
+      "direction": {
+        "longitude": -42,
+        "latitude": -5
+      },
+      "width": 75
+    },
+    "kinematicsRevised": {
+      "speed": 1280,
+      "acceleration": -15,
+      "direction": {
+        "longitude": -44,
+        "latitude": -6
+      },
+      "width": 82
+    },
+    "morphology": {
+      "type": "halo",
+      "brightness": "bright",
+      "structure": "three-part"
+    },
+    "alert": {
+      "level": "high",
+      "timeIssued": "2025-08-21T19:28:00+05:30",
+      "estimatedArrival": "2025-08-23T04:45:00+05:30",
+      "probability": 0.92,
+      "impactType": "direct-hit",
+      "geoeffectiveness": "high"
+    },
+    "forecastHistory": [
+      {
+        "timestamp": "2025-08-21T19:28:00+05:30",
+        "arrivalTime": "2025-08-23T06:30:00+05:30",
+        "probability": 0.85,
+        "geoeffectiveness": "high"
+      },
+      {
+        "timestamp": "2025-08-21T21:00:00+05:30",
+        "arrivalTime": "2025-08-23T05:15:00+05:30",
+        "probability": 0.9,
+        "geoeffectiveness": "high"
+      },
+      {
+        "timestamp": "2025-08-22T00:00:00+05:30",
+        "arrivalTime": "2025-08-23T04:45:00+05:30",
+        "probability": 0.92,
+        "geoeffectiveness": "high"
+      }
+    ],
+    "images": {
+      "detectionImage": "/cme-data/cme20250821-005-detection.png",
+      "differenceImage": "/cme-data/cme20250821-005-diff.png",
+      "j-map": "/cme-data/cme20250821-005-jmap.png"
+    }
+  },
+  {
+    "id": "CME20250820-003",
+    "timestamp": "2025-08-20T14:22:00+05:30",
+    "detectionMethod": "SUIT-automated",
+    "associatedEvents": {
+      "flare": null,
+      "filamentEruption": {
+        "id": "FE25082002",
+        "location": "N30E60"
+      },
+      "otherEvent": null
+    },
+    "kinematicsInitial": {
+      "speed": 480,
+      "acceleration": 5,
+      "direction": {
+        "longitude": 60,
+        "latitude": 30
+      },
+      "width": 35
+    },
+    "kinematicsRevised": {
+      "speed": 500,
+      "acceleration": 8,
+      "direction": {
+        "longitude": 62,
+        "latitude": 28
+      },
+      "width": 38
+    },
+    "morphology": {
+      "type": "narrow",
+      "brightness": "faint",
+      "structure": "simple"
+    },
+    "alert": {
+      "level": "low",
+      "timeIssued": "2025-08-20T14:40:00+05:30",
+      "estimatedArrival": null,
+      "probability": 0.15,
+      "impactType": "miss",
+      "geoeffectiveness": "none"
+    },
+    "forecastHistory": [
+      {
+        "timestamp": "2025-08-20T14:40:00+05:30",
+        "arrivalTime": null,
+        "probability": 0.1,
+        "geoeffectiveness": "none"
+      },
+      {
+        "timestamp": "2025-08-20T16:00:00+05:30",
+        "arrivalTime": null,
+        "probability": 0.15,
+        "geoeffectiveness": "none"
+      }
+    ],
+    "images": {
+      "detectionImage": "/cme-data/cme20250820-003-detection.png",
+      "differenceImage": "/cme-data/cme20250820-003-diff.png",
+      "j-map": "/cme-data/cme20250820-003-jmap.png"
+    }
+  },
+  {
+    "id": "CME20250819-002",
+    "timestamp": "2025-08-19T08:45:00+05:30",
+    "detectionMethod": "SUIT-automated",
+    "associatedEvents": {
+      "flare": {
+        "id": "FL25081908",
+        "class": "C8.7",
+        "location": "S22W65",
+        "activeRegion": "AR13248"
+      },
+      "filamentEruption": null,
+      "otherEvent": null
+    },
+    "kinematicsInitial": {
+      "speed": 750,
+      "acceleration": 22,
+      "direction": {
+        "longitude": -65,
+        "latitude": -22
+      },
+      "width": 52
+    },
+    "kinematicsRevised": {
+      "speed": 780,
+      "acceleration": 25,
+      "direction": {
+        "longitude": -68,
+        "latitude": -23
+      },
+      "width": 55
+    },
+    "morphology": {
+      "type": "partial-halo",
+      "brightness": "average",
+      "structure": "three-part"
+    },
+    "alert": {
+      "level": "moderate",
+      "timeIssued": "2025-08-19T09:05:00+05:30",
+      "estimatedArrival": "2025-08-21T15:30:00+05:30",
+      "probability": 0.6,
+      "impactType": "glancing-blow",
+      "geoeffectiveness": "low-to-moderate"
+    },
+    "forecastHistory": [
+      {
+        "timestamp": "2025-08-19T09:05:00+05:30",
+        "arrivalTime": "2025-08-21T18:00:00+05:30",
+        "probability": 0.5,
+        "geoeffectiveness": "low"
+      },
+      {
+        "timestamp": "2025-08-19T12:00:00+05:30",
+        "arrivalTime": "2025-08-21T16:30:00+05:30",
+        "probability": 0.55,
+        "geoeffectiveness": "low-to-moderate"
+      },
+      {
+        "timestamp": "2025-08-19T18:00:00+05:30",
+        "arrivalTime": "2025-08-21T15:30:00+05:30",
+        "probability": 0.6,
+        "geoeffectiveness": "low-to-moderate"
+      }
+    ],
+    "images": {
+      "detectionImage": "/cme-data/cme20250819-002-detection.png",
+      "differenceImage": "/cme-data/cme20250819-002-diff.png",
+      "j-map": "/cme-data/cme20250819-002-jmap.png"
+    }
+  },
+  {
+    "id": "CME20250818-001",
+    "timestamp": "2025-08-18T02:10:00+05:30",
+    "detectionMethod": "SUIT-manual",
+    "associatedEvents": {
+      "flare": {
+        "id": "FL25081802",
+        "class": "X1.5",
+        "location": "N15E25",
+        "activeRegion": "AR13245"
+      },
+      "filamentEruption": {
+        "id": "FE25081801",
+        "location": "N18E22"
+      },
+      "otherEvent": {
+        "id": "EUV25081801",
+        "type": "EUV-wave",
+        "description": "Global EUV wave observed in SUIT 195Å"
+      }
+    },
+    "kinematicsInitial": {
+      "speed": 1850,
+      "acceleration": -20,
+      "direction": {
+        "longitude": 25,
+        "latitude": 15
+      },
+      "width": 120
+    },
+    "kinematicsRevised": {
+      "speed": 1920,
+      "acceleration": -25,
+      "direction": {
+        "longitude": 27,
+        "latitude": 16
+      },
+      "width": 135
+    },
+    "morphology": {
+      "type": "full-halo",
+      "brightness": "very-bright",
+      "structure": "complex"
+    },
+    "alert": {
+      "level": "extreme",
+      "timeIssued": "2025-08-18T02:25:00+05:30",
+      "estimatedArrival": "2025-08-19T16:00:00+05:30",
+      "probability": 0.98,
+      "impactType": "direct-hit",
+      "geoeffectiveness": "severe"
+    },
+    "forecastHistory": [
+      {
+        "timestamp": "2025-08-18T02:25:00+05:30",
+        "arrivalTime": "2025-08-19T18:00:00+05:30",
+        "probability": 0.9,
+        "geoeffectiveness": "high"
+      },
+      {
+        "timestamp": "2025-08-18T04:00:00+05:30",
+        "arrivalTime": "2025-08-19T17:00:00+05:30",
+        "probability": 0.95,
+        "geoeffectiveness": "severe"
+      },
+      {
+        "timestamp": "2025-08-18T08:00:00+05:30",
+        "arrivalTime": "2025-08-19T16:00:00+05:30",
+        "probability": 0.98,
+        "geoeffectiveness": "severe"
+      }
+    ],
+    "images": {
+      "detectionImage": "/cme-data/cme20250818-001-detection.png",
+      "differenceImage": "/cme-data/cme20250818-001-diff.png",
+      "j-map": "/cme-data/cme20250818-001-jmap.png"
+    }
+  }
+]
